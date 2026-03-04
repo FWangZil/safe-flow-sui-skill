@@ -7,9 +7,9 @@ description: Use when running SafeFlow against the shared Sui package with owner
 
 Operate this as a **test skill** for real-world owner/agent collaboration.
 
-Default test Publish API placeholder:
+Default Publish API endpoint:
 
-- `https://PUBLISH_API_BASE_URL_PLACEHOLDER`
+- `https://producer.safeflow.space`
 
 ## Quick Start (Owner-Handoff, Recommended)
 
@@ -20,7 +20,7 @@ cd .claude/skills/safe-flow-sui-skill/scripts
 chmod +x ./*.sh
 ./bootstrap_owner_handoff.sh \
   --package-id 0xcc76747b518ea5d07255a26141fb5e0b81fcdd0dc1cc578a83f88adc003a6191 \
-  --portal-url https://SAFEFLOW_OWNER_PORTAL_URL_PLACEHOLDER
+  --portal-url https://dash.safeflow.space
 ```
 
 2. Ask owner to:

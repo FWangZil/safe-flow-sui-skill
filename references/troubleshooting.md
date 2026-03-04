@@ -18,13 +18,15 @@ sui client new-address ed25519
 sui client active-address
 ```
 
-## `Publish API URL is still placeholder`
+## `Publish API URL is invalid or unreachable`
 
-Replace:
+Default endpoint:
 
-- `https://PUBLISH_API_BASE_URL_PLACEHOLDER`
+- `https://producer.safeflow.space`
 
-with your actual endpoint.
+If your deployment uses another domain, pass:
+
+- `--publish-api-base-url <YOUR_API_URL>`
 
 ## `Walrus blob id is fallback:*`
 

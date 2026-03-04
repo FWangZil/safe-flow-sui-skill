@@ -6,7 +6,7 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/../../../.." && pwd)"
 SKILL_CONFIG="$SCRIPT_DIR/.safeflow-config.json"
 AGENT_SCRIPTS_DIR="$REPO_ROOT/agent_scripts"
 
-DEFAULT_PUBLISH_API_BASE_URL="https://PUBLISH_API_BASE_URL_PLACEHOLDER"
+DEFAULT_PUBLISH_API_BASE_URL="https://producer.safeflow.space"
 DEFAULT_POLL_MS="3000"
 DEFAULT_TTL_SEC="600"
 DEFAULT_AMOUNT_MIST="1000000"
@@ -133,10 +133,6 @@ if ! is_sui_address "$AGENT_ADDRESS" || ! is_sui_address "$WALLET_ID" || ! is_su
 fi
 
 BASE="${PUBLISH_API_BASE_URL%/}"
-if [[ "$BASE" == *"PLACEHOLDER"* ]]; then
-    error "Publish API URL is still placeholder: $BASE"
-    exit 1
-fi
 
 info "Checking Publish API health..."
 curl -fsS "$BASE/health" | jq .
